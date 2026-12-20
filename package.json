@@ -1,0 +1,19 @@
+{
+  "name": "sharu-bot",
+  "version": "1.0.0",
+  "description": "A Discord bot that forwards mentioned messages to an OpenAI v1-compatible API and posts the answer back as a reply to the original message",
+  "main": "src/index.js",
+  "scripts": {
+    "setup": "node scripts/setup.js",
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=18.11"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.5"
+  }
+}
